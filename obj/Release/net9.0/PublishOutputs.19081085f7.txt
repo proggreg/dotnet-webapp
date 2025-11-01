@@ -1,0 +1,7 @@
+/var/folders/y0/mrq_6h995dx10z3g_c2h5v380000gn/T/379f5afb-f5a7-44d2-896b-3d50a4897aa5/MyWebApp
+/var/folders/y0/mrq_6h995dx10z3g_c2h5v380000gn/T/379f5afb-f5a7-44d2-896b-3d50a4897aa5/appsettings.Development.json
+/var/folders/y0/mrq_6h995dx10z3g_c2h5v380000gn/T/379f5afb-f5a7-44d2-896b-3d50a4897aa5/appsettings.json
+/var/folders/y0/mrq_6h995dx10z3g_c2h5v380000gn/T/379f5afb-f5a7-44d2-896b-3d50a4897aa5/MyWebApp.dll
+/var/folders/y0/mrq_6h995dx10z3g_c2h5v380000gn/T/379f5afb-f5a7-44d2-896b-3d50a4897aa5/MyWebApp.deps.json
+/var/folders/y0/mrq_6h995dx10z3g_c2h5v380000gn/T/379f5afb-f5a7-44d2-896b-3d50a4897aa5/MyWebApp.runtimeconfig.json
+/var/folders/y0/mrq_6h995dx10z3g_c2h5v380000gn/T/379f5afb-f5a7-44d2-896b-3d50a4897aa5/MyWebApp.pdb
